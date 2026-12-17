@@ -1,0 +1,126 @@
+{
+  "name": "DecisionTrace Time-Cut Corpus v1.0",
+  "scale": "full",
+  "synthetic_smoke": false,
+  "simulated_pos": true,
+  "risk_scores": "causal heuristic",
+  "files": {
+    "timecut_tensors.npz": {
+      "rows": 661213,
+      "bytes": 657909801,
+      "sha256": "a434c688390d301c8e4c72032ca67a5f3e50b98679557c0f1eb159709f1fc618"
+    },
+    "timeseries_windows.parquet": {
+      "rows": 661213,
+      "bytes": 118822326,
+      "sha256": "af4f0b6277d39d32896b4847dca89a56827b6212071b668c0f088f1647755d20",
+      "split_counts": {
+        "train": 448366,
+        "val": 25182,
+        "test": 187665
+      },
+      "split_ratios": {
+        "train": 0.6780961656833728,
+        "val": 0.03808455066672918,
+        "test": 0.283819283649898
+      }
+    },
+    "evidence_documents.parquet": {
+      "rows": 1928839,
+      "bytes": 157428734,
+      "sha256": "6158dc26d4a338b816d07d61f8c11b63a9e03cc09082f2c5b704bc946b45bab1"
+    },
+    "finreason_sft_all.parquet": {
+      "rows": 584279,
+      "bytes": 33252435,
+      "sha256": "2a68d1e4a9c5344d657db1790c8b27794cb5487e170791fc234955829ff57c17",
+      "split_counts": {
+        "train": 388139,
+        "val": 23550,
+        "test": 172590
+      },
+      "split_ratios": {
+        "train": 0.6643042108307846,
+        "val": 0.04030608664696147,
+        "test": 0.29538970252225394
+      }
+    },
+    "replay_eval_index.parquet": {
+      "rows": 187665,
+      "bytes": 10761131,
+      "sha256": "c32068bc3191d1590edaf0628cc7d5019ae7f638b6462c9a7ffd021d58600505",
+      "split_counts": {
+        "train": 0,
+        "val": 0,
+        "test": 187665
+      },
+      "split_ratios": {
+        "train": 0.0,
+        "val": 0.0,
+        "test": 1.0
+      }
+    },
+    "storeagent_pos.parquet": {
+      "rows": 80000,
+      "bytes": 1908736,
+      "sha256": "3d53e1cd34d72ec7cd220d9911c81b127ed691188b221b7d6e0017c40dce4cba",
+      "split_counts": {
+        "train": 26900,
+        "val": 19900,
+        "test": 33200
+      },
+      "split_ratios": {
+        "train": 0.33625,
+        "val": 0.24875,
+        "test": 0.415
+      }
+    },
+    "replay_llm_bench.jsonl": {
+      "rows": 300,
+      "bytes": 649054,
+      "sha256": "0a192f5c494b6005d1f7639b8de18a9b51e330718b4c63ce3832b928d7561e5d"
+    },
+    "finreason_sft_train.jsonl": {
+      "rows": 18000,
+      "bytes": 37953208,
+      "sha256": "b7a0af5c82344339a0924d285c6a1281709d3070b613904ce1ac81f627a4b55b"
+    },
+    "finreason_sft_val.jsonl": {
+      "rows": 2000,
+      "bytes": 4220894,
+      "sha256": "f7b2c11a638c72270cb7a46978b50b2bef859a8e8a1466b3b3fbd2d0d2d5043a"
+    },
+    "finreason_sft_test.jsonl": {
+      "rows": 2000,
+      "bytes": 4178420,
+      "sha256": "c871a24716636773ec0a8e2e7c356e3ec11986ba3be7acbb623a3f1a6fbded13"
+    },
+    "storeagent_sft.jsonl": {
+      "rows": 2000,
+      "bytes": 2895417,
+      "sha256": "5dc2ff625e4005aa72bfd5ef9b2c999c862c4a3d72fd50be6e21d49e8bfad18f"
+    }
+  },
+  "total_rows": 3441996,
+  "split_ratios": {
+    "train": 0.6780961656833728,
+    "val": 0.03808455066672918,
+    "test": 0.283819283649898
+  },
+  "leakage_violations": 0,
+  "features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_20d",
+    "ret_60d",
+    "vol_5d",
+    "vol_20d",
+    "vol_60d",
+    "max_dd_60d",
+    "vol_zscore_20d",
+    "rel_strength_20d",
+    "close_to_high_60d",
+    "gap_5d"
+  ],
+  "elapsed_seconds": 84.89894325299247
+}

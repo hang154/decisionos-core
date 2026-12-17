@@ -1,0 +1,15 @@
+{
+  "Recall@1": 0.7604166666666666,
+  "Recall@5": 0.9091666666666667,
+  "MRR@10": 0.8841246693121692,
+  "temporal_leakage_rate": 0.0,
+  "blocked_future_docs": 3821,
+  "avg_query_ms": 8.626732916090987,
+  "index_size_docs": 1928839,
+  "query_count": 1200,
+  "replay_queries": 300,
+  "gpu_name": "NVIDIA H200",
+  "index_sha256": "233fcdf4337bda9817033868e18f193ce9355cbeb7f853763fc6e9e2713b212d",
+  "elapsed_seconds": 496.45238229499955,
+  "smoke": false
+}

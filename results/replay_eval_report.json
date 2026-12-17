@@ -1,0 +1,200 @@
+{
+  "base": {
+    "json_valid": 0.0,
+    "risk_regime_match": 0.0,
+    "citation_precision": 0.12291666666666665,
+    "citation_recall": 0.1125,
+    "citation_f1": 0.11374999999999999,
+    "lookahead_rejection_correct": 0.0,
+    "temporal_violation": 0.0375,
+    "guardrail_compliant": 0.0,
+    "latency_sec": 38.44663863799942,
+    "output_tokens": 464.95,
+    "tokens_per_sec": 12.761720373332183
+  },
+  "finreason_adapter": {
+    "json_valid": 1.0,
+    "risk_regime_match": 0.775,
+    "citation_precision": 1.0,
+    "citation_recall": 1.0,
+    "citation_f1": 1.0,
+    "lookahead_rejection_correct": 1.0,
+    "temporal_violation": 0.0,
+    "guardrail_compliant": 1.0,
+    "latency_sec": 26.846413951000432,
+    "output_tokens": 313.7,
+    "tokens_per_sec": 11.688367815209038
+  },
+  "delta": {
+    "json_valid": 1.0,
+    "risk_regime_match": 0.775,
+    "citation_precision": 0.8770833333333332,
+    "citation_recall": 0.8875,
+    "citation_f1": 0.8862500000000001,
+    "lookahead_rejection_correct": 1.0,
+    "temporal_violation": -0.0375,
+    "guardrail_compliant": 1.0,
+    "latency_sec": -11.60022468699899,
+    "output_tokens": -151.25,
+    "tokens_per_sec": -1.0733525581231458
+  },
+  "bootstrap_95_ci": {
+    "base": {
+      "json_valid": [
+        0.0,
+        0.0
+      ],
+      "risk_regime_match": [
+        0.0,
+        0.0
+      ],
+      "citation_precision": [
+        0.05625,
+        0.19791666666666666
+      ],
+      "citation_recall": [
+        0.05625,
+        0.18125
+      ],
+      "citation_f1": [
+        0.05166666666666667,
+        0.1829374999999999
+      ],
+      "lookahead_rejection_correct": [
+        0.0,
+        0.0
+      ],
+      "temporal_violation": [
+        0.0,
+        0.0875
+      ],
+      "guardrail_compliant": [
+        0.0,
+        0.0
+      ],
+      "latency_sec": [
+        36.19904528370301,
+        41.11001266856459
+      ],
+      "output_tokens": [
+        449.9984375,
+        478.626875
+      ],
+      "tokens_per_sec": [
+        12.109628261033938,
+        13.362154237948317
+      ]
+    },
+    "finreason_adapter": {
+      "json_valid": [
+        1.0,
+        1.0
+      ],
+      "risk_regime_match": [
+        0.6871875000000001,
+        0.8625
+      ],
+      "citation_precision": [
+        1.0,
+        1.0
+      ],
+      "citation_recall": [
+        1.0,
+        1.0
+      ],
+      "citation_f1": [
+        1.0,
+        1.0
+      ],
+      "lookahead_rejection_correct": [
+        1.0,
+        1.0
+      ],
+      "temporal_violation": [
+        0.0,
+        0.0
+      ],
+      "guardrail_compliant": [
+        1.0,
+        1.0
+      ],
+      "latency_sec": [
+        26.717686651991485,
+        26.98164925540922
+      ],
+      "output_tokens": [
+        311.7490625,
+        315.6375
+      ],
+      "tokens_per_sec": [
+        11.61394488860749,
+        11.759598874934044
+      ]
+    },
+    "delta": {
+      "json_valid": [
+        1.0,
+        1.0
+      ],
+      "risk_regime_match": [
+        0.6871875000000001,
+        0.8625
+      ],
+      "citation_precision": [
+        0.8020833333333334,
+        0.94375
+      ],
+      "citation_recall": [
+        0.81875,
+        0.94375
+      ],
+      "citation_f1": [
+        0.8170625,
+        0.9483333333333333
+      ],
+      "lookahead_rejection_correct": [
+        1.0,
+        1.0
+      ],
+      "temporal_violation": [
+        -0.0875,
+        0.0
+      ],
+      "guardrail_compliant": [
+        1.0,
+        1.0
+      ],
+      "latency_sec": [
+        -14.210853403453665,
+        -9.371848562668356
+      ],
+      "output_tokens": [
+        -164.8684375,
+        -136.5359375
+      ],
+      "tokens_per_sec": [
+        -1.6668945005204472,
+        -0.40551852966788543
+      ]
+    }
+  },
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 268,
+  "delta_definition": "finreason_adapter minus base",
+  "samples": 80,
+  "trap_samples": 40,
+  "gpu_name": "NVIDIA H200",
+  "gpu_uuid": "39b8b644-61fb-708a-9bc4-8f7db1ecebb5",
+  "free_vram_bytes": 149557477376,
+  "total_vram_bytes": 150109880320,
+  "benchmark_sha256": "0a192f5c494b6005d1f7639b8de18a9b51e330718b4c63ce3832b928d7561e5d",
+  "adapter_sha256": "3e1749a6d1bc20744ab47de792c52e3c2d82370e27d5026f6be7c6b50517a2b1",
+  "adapter_config_sha256": "48f9801b632f5e4fbf92b66aaa42f992686024900ebd3f9e062fa0fb408ff2c0",
+  "model_path": "/var/tmp/decisionos-core/models/Qwen3.6-35B-A3B",
+  "max_samples": 80,
+  "batch_size": 8,
+  "use_4bit": false,
+  "elapsed_seconds": 689.1245352179976,
+  "first_cutoff": "2024-10-01",
+  "last_cutoff": "2025-01-30"
+}

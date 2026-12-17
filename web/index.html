@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>DecisionOS Core · 시점절단 리스크 분석</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand"><svg width="32" height="34" viewBox="0 0 32 34" aria-hidden="true">
+    <path fill="#2359e8" d="M1 6 12 0l18 10-10 6z"/><path fill="#1739a5" d="M1 10l9 5v17l-9-5z"/>
+    <path fill="#4489ff" d="m13 16 8 4 10-6v11l-18 9z"/></svg>DecisionOS <span>Core</span></div>
+  <nav aria-label="분석 메뉴">
+    <button data-view="finance" aria-current="page"><i data-icon="chart"></i>금융 분석</button>
+    <button data-view="replay"><i data-icon="replay"></i>리플레이 평가</button>
+    <button data-view="store"><i data-icon="store"></i>StoreAgent</button>
+    <button data-view="audit"><i data-icon="shield"></i>투명성</button>
+  </nav>
+  <div class="connection"><span id="status">데이터 로딩 중</span>
+    <a href="https://github.com/hang154/decisionos-core" aria-label="GitHub 저장소" target="_blank" rel="noopener"><i data-icon="github"></i></a>
+  </div>
+</div></header>
+<main class="wrap">
+  <div id="error" role="alert" hidden></div>
+  <section id="finance">
+    <div class="heading">
+      <div><div class="kicker">DECISIONOS CORE</div><h1>금융 시점절단 리포트</h1></div>
+      <div class="controls">
+        <label class="select"><i data-icon="search"></i><select id="ticker" aria-label="분석 종목"></select></label>
+        <label class="switch"><input type="checkbox" id="trap" checked><span></span>미래 문서 주입</label>
+      </div>
+    </div>
+    <div class="grid">
+      <article class="market">
+        <div class="row"><h2>가격과 리스크 추이</h2><div class="legend"><b>분석 구간</b><b class="future">차단 구간</b></div></div>
+        <div id="price"></div>
+        <div class="plot" id="marketPlot"></div>
+        <div class="slider">
+          <input type="range" id="cutoff" min="0" aria-label="금융 분석 기준일">
+          <div class="row"><small id="from"></small><label for="cutoff"><i data-icon="calendar"></i>기준일 <output id="date"></output></label><small id="to"></small></div>
+        </div>
+      </article>
+      <article id="risk"></article>
+    </div>
+    <div class="grid evidence"><article id="allowed"></article><article id="blocked"></article></div>
+    <article id="report"></article>
+  </section>
+  <section id="replay" hidden>
+    <div class="heading"><div><div class="kicker">WALK-FORWARD REPLAY</div><h1>리플레이 평가</h1></div><span id="metricsSource" class="tag"></span></div>
+    <div class="grid"><article id="compare"></article><article id="versions"></article></div>
+    <article>
+      <div class="row"><h2>시점별 응답 비교</h2><label class="select"><select id="benchmark" aria-label="리플레이 사례"></select></label></div>
+      <div id="answers"></div>
+    </article>
+  </section>
+  <section id="store" hidden>
+    <div class="heading"><div><div class="kicker">STOREAGENT</div><h1>매장 운영 리포트</h1></div>
+      <div class="controls"><label class="select"><i data-icon="store"></i><select id="shop" aria-label="분석 매장"></select></label>
+      <input id="storeDate" aria-label="매장 기준일" type="date"></div>
+    </div>
+    <div class="grid"><article id="storeChart"></article><article id="diagnosis"></article></div>
+    <article id="checklist"></article>
+  </section>
+  <section id="audit" hidden>
+    <div class="heading"><div><div class="kicker">KAIT AUDIT TRAIL</div><h1>모델·코퍼스·오픈소스</h1></div><span class="tag">RQT-26-050268</span></div>
+    <div id="lineage"></div>
+  </section>
+</main>
+<footer class="wrap">KAIT 2026 HPC GPU Project <span>RQT-26-050268</span></footer>
+<dialog id="reader" aria-labelledby="docTitle"><form method="dialog"><button aria-label="닫기">×</button></form><div id="docBody"></div></dialog>
+<noscript>대시보드를 사용하려면 JavaScript를 활성화하세요.</noscript>
+</body>
+</html>

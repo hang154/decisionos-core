@@ -1,0 +1,65 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA H200",
+    "gpu_uuid": "952b7898-9f14-9ffc-9567-4ad1bd517030",
+    "torch_version": "2.10.0a0+b558c986e8.nv25.11",
+    "vram_fraction": null,
+    "precision": "bf16",
+    "total_vram_mb": 143155.9375,
+    "free_vram_mb": 142629.125
+  },
+  "run": {
+    "model_config": {
+      "d_model": 256,
+      "nhead": 8,
+      "num_layers": 6,
+      "dim_feedforward": 1024,
+      "dropout": 0.1,
+      "embed_dim": 128
+    },
+    "seed": 50268,
+    "epochs": 25,
+    "batch_size": 2048,
+    "lr": 0.001,
+    "input_sha256": "a434c688390d301c8e4c72032ca67a5f3e50b98679557c0f1eb159709f1fc618",
+    "device": "cuda"
+  },
+  "elapsed_seconds": 128.31873628900212,
+  "throughput_samples_sec": 95505.55649276562,
+  "effective_samples_sec": 87353.96189340985,
+  "peak_vram_mb": 3484.9443359375,
+  "sha256": "8a728d5ef6ff81f45657547d886510e5363bab452e890241af7256e7dc140b65",
+  "best_epoch": 2,
+  "best_val_loss": 0.58484358867445,
+  "split_counts": {
+    "train": 448366,
+    "val": 25182,
+    "test": 187665
+  },
+  "test_metrics": {
+    "Persistence/EWMA": {
+      "auroc": 0.686182559072052,
+      "brier": 0.2002523373811034,
+      "f1": 0.005301664722722935,
+      "spearman": 0.6065913750003487,
+      "n": 187665
+    },
+    "Ridge/Logistic": {
+      "auroc": 0.7317858968453792,
+      "brier": 0.1889288409792879,
+      "f1": 0.1820683055206651,
+      "spearman": 0.6415262510447722,
+      "n": 187665
+    },
+    "TimeCut v2": {
+      "auroc": 0.7635926436401711,
+      "brier": 0.1774013622547525,
+      "f1": 0.43051013548159206,
+      "spearman": 0.7226937457088479,
+      "n": 187665
+    }
+  },
+  "classification_target": "vol_expansion_label",
+  "regression_target": "fwd_vol_20d"
+}
